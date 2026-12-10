@@ -1,0 +1,15 @@
+{
+  "build": "rwem-2af587",
+  "stack": [
+    "csharp",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 353,
+  "rev": "xsej-71a7"
+}
