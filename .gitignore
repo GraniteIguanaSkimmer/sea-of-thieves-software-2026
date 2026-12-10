@@ -1,0 +1,8 @@
+# rwem-2af587
+bin/
+*.log
+obj/
+*.user
+.DS_Store
+tmp/
+# 29vf-7c8e
