@@ -1,0 +1,8 @@
+{
+  "name": "sea-of-thieves-software-2026",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "c4sp-07e5"
+}
